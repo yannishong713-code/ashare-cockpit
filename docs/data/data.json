@@ -1,9 +1,9 @@
 {
  "meta": {
   "title": "A股资金·政策驾驶舱",
-  "generated_at": "2026-12-12 08:39:12",
-  "market_closed": true,
-  "asof": "行情 2026-12-11 16:14；涨跌分布 20261211",
+  "generated_at": "2026-12-15 11:52:57",
+  "market_closed": false,
+  "asof": "行情 2026-12-15 11:52；涨跌分布 20261215",
   "data_src": "数据：腾讯行情/东方财富；宏观政策：手动维护(带日期来源)",
   "note_holdings": [
    "588790 该代码的实际产品是「科创AIETF博时」，与预期的宽基科创ETF可能不同，请核对，如需换成科创50ETF(588000) 直接改 code。",
@@ -13,7 +13,7 @@
  "conclusion": {
   "verdict": "今日：观望",
   "verdict_src": "自动规则",
-  "explain": "经济偏弱；政策预期增强；成交放量。 以持有和换仓为主，不提高总仓位，等成交放量确认。",
+  "explain": "经济偏弱；政策预期增强。 以持有和换仓为主，不提高总仓位，等成交放量确认。",
   "market_state": {
    "name": "存量博弈",
    "color": "yellow",
@@ -21,17 +21,17 @@
   },
   "sh": {
    "name": "上证指数",
-   "price": 3629.1,
-   "chg_pct": -0.65,
-   "asof": "2026-12-11 16:14"
+   "price": 3626.56,
+   "chg_pct": -0.17,
+   "asof": "2026-12-15 11:52"
   },
-  "turnover_wan": 1.72,
+  "turnover_wan": 0.84,
   "main_yi": null,
   "breadth": {
-   "up": 2817,
-   "down": 2403,
-   "flat": 166,
-   "qdate": "20261211"
+   "up": 1498,
+   "down": 3761,
+   "flat": 126,
+   "qdate": "20261215"
   }
  },
  "vars": {
@@ -71,12 +71,7 @@
    "asof": "2026-09-03",
    "src": "中国金融信息网(2026-08-27)、证券之星(2026-09-01)、券商9月策略(2026-08-31)"
   },
-  "money": {
-   "status": "存量博弈",
-   "color": "yellow",
-   "note": "沪深成交1.72万亿、较5日均放量；无持续放量，以板块轮动为主",
-   "asof": "2026-12-11 16:14"
-  },
+  "money": null,
   "global_risk": [
    {
     "date": "2026-08-28~09-03",
@@ -96,10 +91,10 @@
    "tag": null,
    "kind": "个股",
    "market": "A股",
-   "price": 24.89,
-   "chg_pct": -0.68,
-   "chg5": 0.28203062046736616,
-   "pos20": 0.6449704142011835,
+   "price": 25.31,
+   "chg_pct": -0.63,
+   "chg5": 1.5650080256821797,
+   "pos20": 0.7692307692307688,
    "proxy": null,
    "flow": {
     "today": null,
@@ -118,10 +113,10 @@
    "tag": "现金流ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.928,
-   "chg_pct": -0.75,
-   "chg5": 0.10787486515642097,
-   "pos20": 0.030303030303030404,
+   "price": 0.942,
+   "chg_pct": -0.21,
+   "chg5": 0.0,
+   "pos20": 0.3939393939393919,
    "proxy": null,
    "flow": {
     "today": null,
@@ -140,10 +135,10 @@
    "tag": "半导体设备ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.575,
-   "chg_pct": -3.36,
-   "chg5": 0.3490401396160525,
-   "pos20": 0.8529411764705881,
+   "price": 0.572,
+   "chg_pct": 1.42,
+   "chg5": -1.7241379310344862,
+   "pos20": 0.8161764705882351,
    "proxy": null,
    "flow": {
     "today": null,
@@ -152,9 +147,9 @@
     "pct": null,
     "board": null
    },
-   "action": "减仓",
-   "action_color": "red",
-   "reason": "近20日高位(85%)且5日回落，先减部分锁盈"
+   "action": "等待",
+   "action_color": "yellow",
+   "reason": "信号中性，保持耐心"
   },
   {
    "code": "sz159755",
@@ -162,10 +157,10 @@
    "tag": "电池ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.681,
-   "chg_pct": -0.15,
-   "chg5": 0.5908419497784312,
-   "pos20": 0.3733333333333339,
+   "price": 0.689,
+   "chg_pct": -0.72,
+   "chg5": 1.3235294117647012,
+   "pos20": 0.5142857142857136,
    "proxy": null,
    "flow": {
     "today": null,
@@ -184,21 +179,21 @@
    "tag": "港股互联网ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.46,
-   "chg_pct": 0.0,
-   "chg5": 4.308390022675734,
-   "pos20": 0.2794117647058826,
+   "price": 0.462,
+   "chg_pct": -1.28,
+   "chg5": 1.3157894736842035,
+   "pos20": 0.4468085106382984,
    "proxy": "恒生科技指数",
    "flow": {
     "today": null,
     "f5": null,
     "f10": null,
-    "pct": 0.3,
+    "pct": -1.4,
     "board": null
    },
-   "action": "逢跌加",
-   "action_color": "green",
-   "reason": "低位(27%)企稳回升(+4.3%/5日)"
+   "action": "持有",
+   "action_color": "blue",
+   "reason": "趋势平稳偏强，继续持有"
   },
   {
    "code": "sh512800",
@@ -206,10 +201,32 @@
    "tag": "银行ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.902,
-   "chg_pct": 0.11,
-   "chg5": -0.879120879120876,
-   "pos20": 0.16666666666666666,
+   "price": 0.896,
+   "chg_pct": 0.0,
+   "chg5": 0.0,
+   "pos20": 0.12903225806451613,
+   "proxy": null,
+   "flow": {
+    "today": null,
+    "f5": null,
+    "f10": null,
+    "pct": null,
+    "board": null
+   },
+   "action": "持有",
+   "action_color": "blue",
+   "reason": "趋势平稳偏强，继续持有"
+  },
+  {
+   "code": "sh515880",
+   "name": "通信ETF国泰",
+   "tag": "通信ETF",
+   "kind": "ETF",
+   "market": "A股",
+   "price": 0.402,
+   "chg_pct": -0.99,
+   "chg5": -2.9126213592232886,
+   "pos20": 0.40000000000000024,
    "proxy": null,
    "flow": {
     "today": null,
@@ -223,37 +240,15 @@
    "reason": "信号中性，保持耐心"
   },
   {
-   "code": "sh515880",
-   "name": "通信ETF国泰",
-   "tag": "通信ETF",
-   "kind": "ETF",
-   "market": "A股",
-   "price": 0.402,
-   "chg_pct": -1.71,
-   "chg5": -4.739336492890988,
-   "pos20": 0.4210526315789476,
-   "proxy": null,
-   "flow": {
-    "today": null,
-    "f5": null,
-    "f10": null,
-    "pct": null,
-    "board": null
-   },
-   "action": "等待",
-   "action_color": "yellow",
-   "reason": "中期偏弱，等右侧信号"
-  },
-  {
    "code": "sh588790",
    "name": "科创AIETF博时",
    "tag": "科创ETF588790",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.671,
-   "chg_pct": -2.04,
-   "chg5": -0.14880952380952328,
-   "pos20": 0.6967213114754105,
+   "price": 0.665,
+   "chg_pct": 0.45,
+   "chg5": -1.3254786450662803,
+   "pos20": 0.6885245901639351,
    "proxy": null,
    "flow": {
     "today": null,
@@ -272,10 +267,10 @@
    "tag": "电网设备ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 1.357,
-   "chg_pct": -0.22,
-   "chg5": 0.0,
-   "pos20": 0.6935483870967742,
+   "price": 1.36,
+   "chg_pct": -1.31,
+   "chg5": 0.8902077151335286,
+   "pos20": 0.7177419354838719,
    "proxy": null,
    "flow": {
     "today": null,
@@ -294,10 +289,10 @@
    "tag": "机器人ETF",
    "kind": "ETF",
    "market": "A股",
-   "price": 0.893,
-   "chg_pct": 0.11,
-   "chg5": 2.5258323765786406,
-   "pos20": 0.7769784172661869,
+   "price": 0.911,
+   "chg_pct": 1.22,
+   "chg5": 3.287981859410438,
+   "pos20": 0.9064748201438848,
    "proxy": null,
    "flow": {
     "today": null,
@@ -316,10 +311,10 @@
    "tag": "黄金ETF",
    "kind": "ETF",
    "market": "海外",
-   "price": 7.473,
-   "chg_pct": -3.06,
-   "chg5": 0.6058158319870666,
-   "pos20": 0.4175824175824176,
+   "price": 7.56,
+   "chg_pct": -0.18,
+   "chg5": -2.0725388601036343,
+   "pos20": 0.7096188747731396,
    "proxy": null,
    "flow": {
     "today": null,
@@ -328,9 +323,9 @@
     "pct": null,
     "board": null
    },
-   "action": "持有",
-   "action_color": "blue",
-   "reason": "趋势平稳偏强，继续持有"
+   "action": "等待",
+   "action_color": "yellow",
+   "reason": "中期偏弱，等右侧信号"
   },
   {
    "code": "sh513100",
@@ -338,38 +333,16 @@
    "tag": "纳指ETF",
    "kind": "ETF",
    "market": "海外",
-   "price": 2.055,
-   "chg_pct": -2.47,
-   "chg5": -3.8371548900327457,
-   "pos20": 0.04285714285714445,
+   "price": 2.079,
+   "chg_pct": -0.62,
+   "chg5": -2.3015500234851993,
+   "pos20": 0.24409448818897703,
    "proxy": "纳斯达克",
    "flow": {
     "today": null,
     "f5": null,
     "f10": null,
-    "pct": 1.1,
-    "board": null
-   },
-   "action": "等待",
-   "action_color": "yellow",
-   "reason": "处于超跌区但仍在下行，等放量企稳"
-  },
-  {
-   "code": "sz159655",
-   "name": "标普500ETF华夏",
-   "tag": "标普500ETF",
-   "kind": "ETF",
-   "market": "海外",
-   "price": 1.887,
-   "chg_pct": -3.13,
-   "chg5": -1.8720748829953227,
-   "pos20": 0.3360000000000003,
-   "proxy": "标普500",
-   "flow": {
-    "today": null,
-    "f5": null,
-    "f10": null,
-    "pct": 0.3,
+    "pct": -1.2,
     "board": null
    },
    "action": "等待",
@@ -377,15 +350,37 @@
    "reason": "中期偏弱，等右侧信号"
   },
   {
+   "code": "sz159655",
+   "name": "标普500ETF华夏",
+   "tag": "标普500ETF",
+   "kind": "ETF",
+   "market": "海外",
+   "price": 1.91,
+   "chg_pct": -0.26,
+   "chg5": -0.8822003113648225,
+   "pos20": 0.5963302752293573,
+   "proxy": "标普500",
+   "flow": {
+    "today": null,
+    "f5": null,
+    "f10": null,
+    "pct": -1.1,
+    "board": null
+   },
+   "action": "等待",
+   "action_color": "yellow",
+   "reason": "信号中性，保持耐心"
+  },
+  {
    "code": "sh513880",
    "name": "日经225ETF华安",
    "tag": "日经225ETF",
    "kind": "ETF",
    "market": "海外",
-   "price": 1.813,
-   "chg_pct": -2.94,
-   "chg5": -3.306666666666669,
-   "pos20": 0.054263565891472056,
+   "price": 1.823,
+   "chg_pct": -0.55,
+   "chg5": -3.186404673393528,
+   "pos20": 0.13178294573643337,
    "proxy": null,
    "flow": {
     "today": null,
@@ -411,11 +406,10 @@
  "op": {
   "signal_on": false,
   "signal_cond": [
-   "成交连续放大",
    "指数站上20日线"
   ],
   "headline": "不提高总仓位",
-  "top_action": "半导体设备ETF国泰 减 → 港股通互联网ETF富国 增",
+  "top_action": "持有为主，等待成交放量确认后再动作",
   "events": [],
   "pos_pct": 55,
   "cash_pct": 45
